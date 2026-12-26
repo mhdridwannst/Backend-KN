@@ -65,7 +65,7 @@ npm run build
 npm start
 ```
 
-## Dokumentasi API
+## Dokumentasi AP
 
 Tambahkan daftar endpoint utama atau tautan ke dokumentasi Postman/Swagger di bagian ini.
 
