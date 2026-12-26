@@ -73,10 +73,6 @@ Tambahkan daftar endpoint utama atau tautan ke dokumentasi Postman/Swagger di ba
 | :--- | :--- | :--- |
 | `GET` | `/api/...` | Contoh deskripsi endpoint |
 
-## Kontributor
-
-- [@mhdridwannst](https://github.com/mhdridwannst)
-- [@wannn-sion95](https://github.com/wannn-sion95)
 
 ## Lisensi
 
